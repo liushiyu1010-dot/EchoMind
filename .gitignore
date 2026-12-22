@@ -1,0 +1,17 @@
+# Common ignores
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.db
+logs/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+build/
+target/
+.idea/
+.vscode/
+.mvn/apache-maven-*/
+.mvn/apache-maven-*-bin.zip
