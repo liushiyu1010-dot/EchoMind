@@ -2,7 +2,7 @@
 
 EchoMind 是一个面向客服与运营场景的智能服务示例仓库，包含 Python 和 Java 两套后端实现，以及一个可切换后端的 Vue 前端。系统围绕多 Agent 路由、知识检索、对话记忆、技能配置和运行监控组织服务流程。
 
-> **来源与许可说明**：本仓库以快照形式导入源码，提交历史未包含源项目更早的开发记录。仓库根目录目前没有 `LICENSE` 文件。公开仓库本身不会自动授予他人复制、修改或再发布代码的许可。请按权利人的授权补充准确的作者、贡献和许可信息。可参考 [GitHub 关于为仓库添加许可证的说明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)。
+> **来源与许可说明**：本仓库以快照形式导入源码，提交历史未包含源项目更早的开发记录。仓库根目录的 [`LICENSE`](LICENSE) 采用 MIT 许可，版权署名已按权利人授权填写。请结合许可证文本确认代码的使用和再发布条件。
 
 ## 项目组成
 
